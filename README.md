@@ -43,20 +43,6 @@ Busco constantemente aprimorar meus conhecimentos por meio de projetos práticos
 
 Projeto acadêmico colaborativo voltado ao gerenciamento de pontos de coleta de resíduos e à promoção da educação ambiental.
 
-**Minhas principais contribuições:**
-
-- Desenvolvimento de endpoints REST.
-- Gerenciamento de conteúdos educacionais.
-- Gerenciamento de categorias de resíduos.
-- Controle de acesso baseado em funções (RBAC).
-- Implementação de registros e trilhas de auditoria.
-- Validação de dados e testes automatizados.
-- Documentação de APIs com Swagger.
-
-**Stack:** Node.js, TypeScript, Express, Prisma ORM, MySQL, Firebase e Docker.
-
-O projeto utiliza metodologias ágeis, versionamento de código e desenvolvimento colaborativo por meio de branches e pull requests.
-
 ## Formação acadêmica
 
 - Análise e Desenvolvimento de Sistemas — UNIFACIG (2025–2027).
