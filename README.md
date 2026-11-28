@@ -74,12 +74,6 @@ O projeto utiliza metodologias ágeis, versionamento de código e desenvolviment
 - Aprimorar minhas habilidades em desenvolvimento Full Stack.
 - Participar de projetos colaborativos.
 - Evoluir profissionalmente na área de desenvolvimento de software.
-
-## Contato
-
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ferreiraheraldo3@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PedroAndradeFerr)
-
 ---
 
 
