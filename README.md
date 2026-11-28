@@ -3,14 +3,6 @@
 
 **Backend Developer | Estudante de ADS | Assistente de Informática**
 
-## Sobre mim
-
-Sou estudante de Análise e Desenvolvimento de Sistemas na UNIFACIG, com previsão de conclusão em 2027, e atualmente atuo como Assistente de Informática na instituição.
-
-Tenho interesse em desenvolvimento Backend e Full Stack, com foco na construção de APIs REST, bancos de dados relacionais e boas práticas de desenvolvimento de software.
-
-Busco constantemente aprimorar meus conhecimentos por meio de projetos práticos, cursos e experiências profissionais.
-
 ## Tecnologias e ferramentas
 
 ### Linguagens de programação
